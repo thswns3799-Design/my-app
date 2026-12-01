@@ -1,0 +1,6 @@
+{
+  "name": "인하공전 마켓 (InhaTC Market)",
+  "description": "인하공업전문대학 재학생 인증 기반 캠퍼스 안전 직거래 중고마켓",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

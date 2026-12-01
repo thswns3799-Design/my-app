@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    font-family: 'Noto Sans KR', 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    background-color: #eceaf5;
+    color: #18181b;
+  }
+}
+
+.font-display {
+  font-family: 'Outfit', 'Noto Sans KR', sans-serif;
+}
+
+.font-num {
+  font-family: 'Outfit', 'JetBrains Mono', 'Noto Sans KR', sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Hide scrollbars inside mobile frame while keeping scroll functional */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
